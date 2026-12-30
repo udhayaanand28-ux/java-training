@@ -3,6 +3,7 @@ java training
 
 ## Lessons
 - [Day 2 — Conditional Statements](DAY2.md)
+- [Day 3 — Loops, Number Problems, and Menus](DAY3.md)
 - [Day 4 — Patterns, Number Manipulation, and Recursion](DAY4.md)
 - [Day 5 — Recursion and Dynamic Programming](DAY5.md)
 - [Day 6 — Trapping Rain Water](DAY6.md)
