@@ -9,4 +9,5 @@ java training
 - [Day 6 — Trapping Rain Water](DAY6.md)
 - [Day 7 — Arrays and Matrices](DAY7.md)
 - [Day 8 — Two Pointers, Loops, and Strings](DAY8.md)
+- [Day 9 — StringBuilder, Anagrams, and Pangrams](DAY9.md)
 - [Day 13 — Java Collections](DAY13.md)
