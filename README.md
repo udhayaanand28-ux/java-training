@@ -11,4 +11,5 @@ java training
 - [Day 8 — Two Pointers, Loops, and Strings](DAY8.md)
 - [Day 9 — StringBuilder, Anagrams, and Pangrams](DAY9.md)
 - [Day 10 — Constructors, `static`, and Method Overloading](DAY10.md)
+- [Day 11 — Constructor Overloading and Inheritance](DAY11.md)
 - [Day 13 — Java Collections](DAY13.md)
