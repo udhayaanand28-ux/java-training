@@ -6,4 +6,5 @@ java training
 - [Day 4 — Patterns, Number Manipulation, and Recursion](DAY4.md)
 - [Day 5 — Recursion and Dynamic Programming](DAY5.md)
 - [Day 6 — Trapping Rain Water](DAY6.md)
+- [Day 7 — Arrays and Matrices](DAY7.md)
 - [Day 13 — Java Collections](DAY13.md)
